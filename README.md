@@ -1,4 +1,5 @@
 🎬 Amazon Prime Video Analytics Dashboard
+
 📌 Project Overview
 
 An interactive Power BI dashboard designed to analyze Amazon Prime Video’s content library and uncover valuable insights related to content distribution, ratings, genres, release trends, and global availability.
